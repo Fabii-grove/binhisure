@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "@stellarx/binhisure-mobile",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "expo start",
+    "check": "tsc --noEmit"
+  }
+}

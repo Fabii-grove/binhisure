@@ -1,0 +1,9 @@
+{
+  "name": "stellarx/binhisure-api",
+  "require": {
+    "php": ">=8.3"
+  },
+  "scripts": {
+    "check": "php -l routes/api.php"
+  }
+}
